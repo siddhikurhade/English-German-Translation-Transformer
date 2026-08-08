@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>English → German Translator</title>
+    <style>
+        /* Background gradient */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f0f4ff, #d9e8ff);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Container */
+        .container {
+            background-color: #ffffff;
+            padding: 30px 40px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+        }
+
+        h1 {
+            color: #003366;
+            margin-bottom: 25px;
+            font-size: 28px;
+        }
+
+        textarea {
+            width: 100%;
+            padding: 15px;
+            margin: 15px 0;
+            font-size: 16px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            resize: none;
+            transition: 0.3s;
+        }
+
+        textarea:focus {
+            border-color: #007BFF;
+            box-shadow: 0 0 5px rgba(0,123,255,0.5);
+            outline: none;
+        }
+
+        button {
+            background-color: #007BFF;
+            color: #fff;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        .output {
+            background-color: #f9f9f9;
+            padding: 15px;
+            margin-top: 20px;
+            border-left: 5px solid #007BFF;
+            border-radius: 8px;
+            text-align: left;
+        }
+
+        .output strong {
+            color: #003366;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>English → German Translator</h1>
+        <form method="POST">
+            <textarea name="english_text" rows="4" placeholder="Enter English text here..."></textarea>
+            <button type="submit">Translate</button>
+        </form>
+        {% if translation %}
+        <div class="output">
+            <strong>German Translation:</strong>
+            <p>{{ translation }}</p>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>

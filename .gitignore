@@ -1,0 +1,16 @@
+# Virtual environment
+eng_ger_env/
+
+# Local model files
+eng_ger_translation_model/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
